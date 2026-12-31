@@ -1,0 +1,40 @@
+{
+  "name": "filesure-company-search",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Intelligent Indian Company Registry Search application built with React, TypeScript, Vite, Tailwind CSS, Fuse.js, PapaParse, and an optional Express REST API.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node server/index.ts",
+    "dev:full": "node scripts/dev-full.mjs",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "preview": "vite preview",
+    "server": "node server/index.ts",
+    "test:search": "node scripts/test-search.ts",
+    "test:api": "node scripts/test-api.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "fuse.js": "^7.1.0",
+    "lucide-react": "^0.511.0",
+    "papaparse": "^5.5.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/cors": "^2.8.18",
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.21",
+    "@types/papaparse": "^5.3.16",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
